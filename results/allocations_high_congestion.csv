@@ -1,0 +1,5 @@
+vessel_id,vessel_name,chosen_port,plant,mt_dispatched,approx_cost_inr
+V001,MV Ganga Glory,Haldia,Bokaro,70000,153875000
+V002,MV Bharat Star,Vizag,Rourkela,55000,118234286
+V003,MV Odisha Queen,Haldia,Durgapur,75000,142366071
+V004,MV Steel Infinity,Dhamra,Burnpur,65000,116735357
